@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GE2262 商业统计复习手册 · 按 Topic 整理</title>
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<script defer src="assets/katex/katex.min.js"></script>
+<script defer src="assets/katex/auto-render.min.js"></script>
+<script src="data.js"></script>
+<style>
+:root{
+  --bg:#f5f6f9; --panel:#ffffff; --ink:#1c2030; --muted:#69728a; --line:#e2e5ee;
+  --brand:#12695e; --brand2:#1f8a6d; --brand-soft:#e6f5f1; --red:#c0392b; --red-soft:#fff0ee;
+  --green:#0f7a52; --green-soft:#e9f7f0; --amber:#9a6a00; --amber-soft:#fff6e0;
+  --shadow:0 1px 3px rgba(24,30,60,.07),0 8px 24px rgba(24,30,60,.05);
+}
+body.dark{
+  --bg:#11131a; --panel:#1a1d27; --ink:#e8eaf2; --muted:#98a0b6; --line:#2b3040;
+  --brand:#5fd6b8; --brand2:#7ce0c4; --brand-soft:#16332d; --red:#ff8a7a; --red-soft:#3a2320;
+  --green:#63d6a4; --green-soft:#17332a; --amber:#f0c46a; --amber-soft:#332917;
+  --shadow:0 1px 3px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.22);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:15px;line-height:1.75}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+#side{position:fixed;left:0;top:0;bottom:0;width:246px;background:var(--panel);
+  border-right:1px solid var(--line);overflow-y:auto;z-index:20;padding:22px 14px 40px}
+#side .logo{font-size:17px;font-weight:750;letter-spacing:.3px;padding:0 10px 4px}
+#side .logo small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:1.2px;margin-top:3px}
+#side .stat{display:flex;gap:6px;flex-wrap:wrap;padding:12px 10px 16px}
+#side .stat span{font-size:11px;color:var(--muted);background:var(--bg);border:1px solid var(--line);
+  border-radius:20px;padding:2px 9px}
+#side nav a{display:block;padding:8px 11px;border-radius:8px;color:var(--ink);font-size:13.5px;
+  margin-bottom:2px;border-left:3px solid transparent}
+#side nav a:hover{background:var(--bg);text-decoration:none}
+#side nav a.active{background:var(--brand-soft);border-left-color:var(--brand);color:var(--brand);font-weight:650}
+#side nav .grp{font-size:10.5px;letter-spacing:1.4px;color:var(--muted);padding:16px 11px 5px;font-weight:700}
+#side .tip{font-size:11.5px;color:var(--muted);padding:14px 11px;line-height:1.65;
+  border-top:1px solid var(--line);margin-top:18px}
+#main{margin-left:246px;padding:0 34px 90px;max-width:1240px}
+#top{position:sticky;top:0;background:var(--bg);z-index:15;padding:18px 0 14px;
+  border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#top h1{font-size:20px;margin:0;font-weight:750;flex:1;min-width:210px}
+#top h1 em{font-style:normal;color:var(--muted);font-size:12px;font-weight:500;display:block;margin-top:2px}
+#q{width:250px;padding:9px 13px;border:1px solid var(--line);border-radius:9px;
+  background:var(--panel);color:var(--ink);font-size:13px;outline:none}
+#q:focus{border-color:var(--brand)}
+.btn{cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--ink);
+  border-radius:9px;padding:8px 13px;font-size:12.5px;white-space:nowrap}
+.btn:hover{border-color:var(--brand);color:var(--brand)}
+#searchinfo{font-size:12px;color:var(--muted)}
+.hero{background:linear-gradient(120deg,#12695e,#1f8a6d 55%,#2f9e86);color:#fff;
+  border-radius:16px;padding:26px 30px;margin:22px 0 8px;box-shadow:var(--shadow)}
+.hero h2{margin:0 0 8px;font-size:24px;letter-spacing:.4px}
+.hero p{margin:0;opacity:.92;font-size:13.5px}
+.hero .pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.hero .pills b{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;padding:4px 12px;font-size:12px;font-weight:500}
+section.chapter{scroll-margin-top:80px;padding-top:30px}
+.ch-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--brand);
+  padding-bottom:10px;margin-bottom:6px;flex-wrap:wrap}
+.ch-num{font-size:34px;font-weight:800;color:var(--brand);line-height:1}
+.ch-head h2{margin:0;font-size:22px;font-weight:750}
+.ch-head .sub{color:var(--muted);font-size:12.5px;margin-left:auto}
+.ch-meta{font-size:12px;color:var(--muted);margin:10px 0 16px}
+.ch-meta code{background:var(--panel);border:1px solid var(--line);border-radius:5px;
+  padding:1px 6px;font-size:11.5px;color:var(--ink)}
+.toc{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 20px}
+.toc span{background:var(--brand-soft);color:var(--brand);border-radius:6px;
+  padding:3px 10px;font-size:12px;font-weight:600}
+h3.sec{font-size:15px;margin:26px 0 12px;padding-left:11px;border-left:4px solid var(--brand);
+  letter-spacing:.3px}
+h3.sec small{font-weight:400;color:var(--muted);font-size:11.5px;margin-left:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:11px;
+  box-shadow:var(--shadow);overflow:hidden}
+.card-h{padding:11px 15px 8px;font-weight:680;font-size:14px;display:flex;
+  align-items:center;gap:8px;flex-wrap:wrap}
+.tag{font-size:10.5px;font-weight:700;letter-spacing:.4px;padding:2px 7px;border-radius:5px;
+  background:var(--brand-soft);color:var(--brand);white-space:nowrap}
+.tag.thm{background:var(--red-soft);color:var(--red)}
+.tag.prop{background:var(--green-soft);color:var(--green)}
+.tag.def{background:var(--amber-soft);color:var(--amber)}
+.card-b{padding:0 15px 13px;font-size:13.3px;color:var(--ink)}
+.card-b p{margin:6px 0}
+.card-b ul{margin:6px 0;padding-left:20px}
+.card-b li{margin:3px 0}
+.src{font-size:11px;color:var(--muted);margin-top:9px!important;
+  border-top:1px dashed var(--line);padding-top:7px}
+.math-block{background:var(--bg);border:1px solid var(--line);border-radius:8px;
+  padding:10px 12px;margin:9px 0;overflow-x:auto;text-align:center;font-size:14px}
+.math-block .katex-display{margin:.35em 0}
+.note{border-left:3px solid var(--amber);background:var(--amber-soft);
+  padding:9px 13px;border-radius:0 8px 8px 0;font-size:12.8px;margin:12px 0}
+.note.red{border-color:var(--red);background:var(--red-soft)}
+.note.green{border-color:var(--green);background:var(--green-soft)}
+.note.blue{border-color:var(--brand);background:var(--brand-soft)}
+/* formula table */
+table.formula{width:100%;border-collapse:collapse;margin:8px 0;font-size:13px}
+table.formula th,table.formula td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+table.formula th{background:var(--brand-soft);color:var(--brand);font-size:11.5px}
+/* gallery */
+.gal-box{margin:12px 0 6px}
+.load-btn{background:var(--panel);border:1px dashed var(--brand);color:var(--brand);
+  border-radius:9px;padding:9px 15px;cursor:pointer;font-size:12.8px;font-weight:600}
+.load-btn:hover{background:var(--brand-soft)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));
+  gap:10px;margin-top:12px}
+.thumb{background:var(--panel);border:1px solid var(--line);border-radius:9px;
+  overflow:hidden;cursor:zoom-in;padding:0;text-align:left;box-shadow:var(--shadow)}
+.thumb img{width:100%;display:block;aspect-ratio:4/3;object-fit:contain;background:#fff}
+.thumb .lb{font-size:10.5px;color:var(--muted);padding:5px 8px;display:block;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(8,10,18,.93);z-index:60;display:none;
+  align-items:center;justify-content:center;flex-direction:column;padding:18px}
+#lb.on{display:flex}
+#lb img{max-width:94vw;max-height:82vh;object-fit:contain;background:#fff;border-radius:6px}
+#lb .cap{color:#cfd3e6;font-size:12.5px;margin-top:12px;text-align:center}
+#lb .close{position:absolute;top:16px;right:22px;color:#fff;font-size:30px;cursor:pointer;
+  line-height:1;background:none;border:0}
+#lb .nav{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:32px;
+  cursor:pointer;background:rgba(255,255,255,.1);border:0;border-radius:8px;padding:8px 16px}
+#lb .prev{left:14px} #lb .next{right:14px}
+/* index table */
+table.idx{width:100%;border-collapse:collapse;background:var(--panel);
+  border:1px solid var(--line);border-radius:11px;overflow:hidden;font-size:12.8px}
+table.idx th,table.idx td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left}
+table.idx th{background:var(--brand-soft);color:var(--brand);font-size:11.5px;letter-spacing:.5px}
+table.idx tr:last-child td{border-bottom:0}
+table.idx td.num{color:var(--muted);font-variant-numeric:tabular-nums}
+.badge{font-size:10.5px;padding:2px 7px;border-radius:5px;background:var(--bg);
+  border:1px solid var(--line);color:var(--muted)}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:12px}
+#toTop{position:fixed;right:22px;bottom:22px;border-radius:50%;width:40px;height:40px;
+  font-size:17px;box-shadow:var(--shadow);display:none;z-index:25}
+body.no-math .math-block{font-family:"SFMono-Regular",Consolas,monospace;color:var(--muted);text-align:left}
+#mathwarn{display:none;background:var(--amber-soft);color:var(--amber);padding:9px 14px;
+  border-radius:8px;font-size:12.5px;margin:14px 0}
+body.no-math #mathwarn{display:block}
+.hide{display:none!important}
+@media(max-width:980px){
+  #side{position:relative;width:100%;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+  #main{margin-left:0;padding:0 18px 70px}
+  #side nav{display:flex;flex-wrap:wrap;gap:3px}
+  #side nav .grp{width:100%;padding:8px 4px 2px}
+  #side nav a{padding:6px 9px;font-size:12px}
+  #top h1{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<aside id="side">
+  <div class="logo">GE2262 复习手册<small>BUSINESS STATISTICS · TOPIC 1–8</small></div>
+  <div class="stat">
+    <span>7 份 PPT + 1 份 PDF</span><span>8 个 Topic</span><span>404 页原图</span>
+  </div>
+  <nav id="nav">
+    <div class="grp">主题</div>
+    <a href="#t1">Topic 1 · 统计导论与描述统计</a>
+    <a href="#t2">Topic 2 · 基础概率</a>
+    <a href="#t3">Topic 3 · 概率分布</a>
+    <a href="#t4">Topic 4 · 抽样分布</a>
+    <a href="#t5">Topic 5 · 置信区间估计</a>
+    <a href="#t6">Topic 6 · 假设检验</a>
+    <a href="#t7">Topic 7 · 比例的统计推断</a>
+    <a href="#t8">Topic 8 · 简单线性回归</a>
+    <div class="grp">其他</div>
+    <a href="#formula">公式速查表</a>
+    <a href="#index">文件索引与使用说明</a>
+  </nav>
+  <div class="tip">公式由 KaTeX 渲染，点击公式可复制 LaTeX 源码。每章末尾可展开原 PPT 页图库，点击放大并用方向键翻页。顶部搜索框跨全部主题检索。</div>
+</aside>
+
+<div id="main">
+  <div id="top">
+    <h1>GE2262 商业统计复习手册<em>按 Topic 整理 · 定义/定理/公式 LaTeX 化 + 原 PPT 页对照</em></h1>
+    <input id="q" type="search" placeholder="搜索公式、定理、关键词…">
+    <span id="searchinfo"></span>
+    <button class="btn" id="theme">切换主题</button>
+  </div>
+
+  <div class="hero">
+    <h2>从描述统计到回归推断，一条完整的课程主线</h2>
+    <p>7 份 PPT + 1 份 PDF 按 Topic 1 → 8 重排；知识点用 LaTeX 重写，全部原页可放大对照。Topic 8 依要求<b>只保留到「斜率的推断/检验」（第 64 页）</b>，其后的 Excel 操作、时间序列、多元回归与 Centa-City Index 已剔除。</p>
+    <div class="pills"><b>Topic 1–8 完整</b><b>404 张原页可放大</b><b>全站搜索</b><b>公式可复制</b><b>Topic 8 截止 p.64</b></div>
+  </div>
+  <div id="mathwarn">未检测到 KaTeX（可能离线）：公式显示为 LaTeX 源码，刷新后重试。</div>
+
+  <!-- ==================== TOPIC 1 ==================== -->
+  <section class="chapter" id="t1" data-ch="1">
+    <div class="ch-head"><div class="ch-num">1</div><h2>Introduction to Statistics 统计导论与描述统计</h2>
+      <span class="sub">95 张幻灯片</span></div>
+    <div class="ch-meta">源文件 <code>Topic 1 Introduction to Statistics (1).pptx</code> · 统计学 = 把数据转化为决策信息</div>
+    <div class="toc"><span>描述统计</span><span>推断统计</span><span>变量类型</span><span>集中趋势</span><span>变异度量</span><span>四分位数</span><span>分布形状</span></div>
+
+    <h3 class="sec">统计学基础 <small>Basics</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>统计学的两个分支</div><div class="card-b">
+        <p><b>统计学</b>：把数据转化为对决策者有用信息的数学分支。</p>
+        <ul><li><b>描述统计（Descriptive）</b>：收集、整理、描述数据。</li>
+        <li><b>推断统计（Inferential）</b>：仅凭样本对总体下结论或做决策。</li></ul>
+        <p class="src">PPT p.3</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>变量类型</div><div class="card-b">
+        <ul><li><b>分类变量（Categorical）</b>：描述品质，如婚姻状况、政党、眼睛颜色。</li>
+        <li><b>数值变量（Numerical）</b>：描述数量。<b>离散</b>：计数所得（子女数、每小时缺陷数）；<b>连续</b>：测量所得（体重、电压）。</li></ul>
+        <p>当取值范围很大时，离散数值变量常按连续变量处理。</p>
+        <p class="src">PPT p.24, p.28</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag">可视化</span>图表选择</div><div class="card-b">
+        <p>分类变量 → <b>汇总表 / 条形图 / 饼图</b>；数值变量 → <b>频数分布 / 直方图</b>。</p>
+        <p class="src">PPT p.28–55（含 Excel 操作与错误图表辨析）</p></div></div>
+    </div>
+
+    <h3 class="sec">集中趋势 <small>Central Tendency</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>均值 Mean</div><div class="card-b">
+        <p>最常用的集中趋势度量；<b>受极端值影响</b>。适用于对称且无异常值的分布。</p>
+        <div class="math-block">\[\bar X=\frac{\sum_{i=1}^{n}X_i}{n}\quad(\text{样本}),\qquad \mu=\frac{\sum_{i=1}^{N}X_i}{N}\quad(\text{总体})\]</div>
+        <p class="src">PPT p.58–60</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>中位数 Median</div><div class="card-b">
+        <p>排序后位于中间的值（50% 在上、50% 在下），<b>稳健（robust）</b>：不受极端值影响。</p>
+        <ul><li>\(n\) 为奇数：取正中间那个数。</li><li>\(n\) 为偶数：取中间两个数的平均。</li></ul>
+        <p>适用于偏斜分布或有明显异常值的数据。</p>
+        <p class="src">PPT p.61</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>众数 Mode</div><div class="card-b">
+        <p>出现次数最多的值；不受极端值影响；数值型与分类型数据都可用。</p>
+        <p>可能没有众数，也可能有多个众数。</p>
+        <p class="src">PPT p.62</p></div></div>
+    </div>
+
+    <h3 class="sec">变异度量 <small>Variation</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>极差 Range</div><div class="card-b">
+        <div class="math-block">\[\text{Range}=X_{\max}-X_{\min}\]</div>
+        <p>最简单的变异度量，但忽略数据的分布方式，<b>对异常值极敏感</b>。</p>
+        <p class="src">PPT p.67</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>方差 Variance</div><div class="card-b">
+        <p>各数据点与均值偏差平方的平均；因数学性质优良而最常用。</p>
+        <div class="math-block">\[S^2=\frac{\sum_{i=1}^{n}(X_i-\bar X)^2}{n-1}\quad(\text{样本}),\qquad \sigma^2=\frac{\sum_{i=1}^{N}(X_i-\mu)^2}{N}\quad(\text{总体})\]</div>
+        <p class="src">PPT p.74</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>标准差 Standard Deviation</div><div class="card-b">
+        <p>方差的平方根，与原数据同单位。</p>
+        <div class="math-block">\[S=\sqrt{\frac{\sum_{i=1}^{n}(X_i-\bar X)^2}{n-1}},\qquad \sigma=\sqrt{\frac{\sum_{i=1}^{N}(X_i-\mu)^2}{N}}\]</div>
+        <p>标准差越小，数据越集中在均值附近；恒为非负，全相等时为 0。</p>
+        <p class="src">PPT p.75–80</p></div></div>
+    </div>
+
+    <h3 class="sec">四分位数与箱线图 <small>Quartiles &amp; Boxplot</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag prop">公式</span>四分位数位置</div><div class="card-b">
+        <div class="math-block">\[Q_1:\ r=\frac{n+1}{4},\qquad Q_2:\ r=\frac{2(n+1)}{4},\qquad Q_3:\ r=\frac{3(n+1)}{4}\]</div>
+        <p>若 \(r\) 为整数，直接取第 \(r\) 位；否则令 \(d=r-\lfloor r\rfloor\)，线性插值：</p>
+        <div class="math-block">\[Q=X_{\lfloor r\rfloor}+d\,(X_{\lfloor r\rfloor+1}-X_{\lfloor r\rfloor})\]</div>
+        <p class="src">PPT p.68–70</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">公式</span>四分位距 IQR 与异常值</div><div class="card-b">
+        <div class="math-block">\[\mathrm{IQR}=Q_3-Q_1\]</div>
+        <p>异常值栅栏（boxplot 的须）：</p>
+        <div class="math-block">\[[Q_1-1.5\,\mathrm{IQR},\ \ Q_3+1.5\,\mathrm{IQR}]\]</div>
+        <p>五数概括：\(X_{\min},Q_1,\text{Median},Q_3,X_{\max}\)。</p>
+        <p class="src">PPT p.72–73, p.84–87</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag">形状</span>偏度与均值/中位数位置</div><div class="card-b">
+        <table class="formula"><tr><th>分布</th><th>偏度</th><th>均值 vs 中位数</th></tr>
+        <tr><td>左偏 Left-skewed</td><td>&lt; 0</td><td>\(\text{Mean}&lt;\text{Median}\)</td></tr>
+        <tr><td>对称 Symmetric</td><td>= 0</td><td>\(\text{Mean}=\text{Median}\)</td></tr>
+        <tr><td>右偏 Right-skewed</td><td>&gt; 0</td><td>\(\text{Median}&lt;\text{Mean}\)</td></tr></table>
+        <p>数据偏斜时，中位数是更合适的集中趋势度量。</p>
+        <p class="src">PPT p.81–83</p></div></div>
+    </div>
+
+    <div class="gal-box"><button class="load-btn" data-ch="1" data-kind="ppt"></button><div class="gallery" id="g-1-ppt"></div></div>
+  </section>
+
+  <!-- ==================== TOPIC 2 ==================== -->
+  <section class="chapter" id="t2" data-ch="2">
+    <div class="ch-head"><div class="ch-num">2</div><h2>Basic Probability 基础概率</h2><span class="sub">37 张幻灯片</span></div>
+    <div class="ch-meta">源文件 <code>GE_Topic 2 Basic Probability.pptx</code></div>
+    <div class="toc"><span>结果与事件</span><span>三种概率</span><span>联合/边际</span><span>加法规则</span><span>条件概率</span><span>独立性</span><span>计数规则</span></div>
+
+    <h3 class="sec">概率基础 <small>Foundations</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>结果、事件与概率</div><div class="card-b">
+        <ul><li><b>结果（outcome）</b>：观测或实验的最基本可能结果。</li><li><b>事件（event）</b>：一个结果或结果的组合。</li><li><b>概率</b>：事件发生的可能性数值，\(0\le P(A)\le 1\)。</li></ul>
+        <p>不可能事件 \(P=0\)，必然事件 \(P=1\)。</p>
+        <p class="src">PPT p.3, p.9</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag">方法</span>概率的三种确定方式</div><div class="card-b">
+        <ul><li><b>先验（a priori）</b>：等可能结果，\(P(A)=\dfrac{\text{事件发生的方式数}}{\text{所有可能结果总数}}\)。</li>
+        <li><b>经验（empirical）</b>：\(P(A)=\dfrac{\text{事件发生次数}}{\text{总观测次数}}\)。</li>
+        <li><b>主观（subjective）</b>：基于个人经验与判断，因人而异。</li></ul>
+        <p class="src">PPT p.10–13</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>联合概率与边际概率</div><div class="card-b">
+        <p><b>联合概率</b>：两个或多个事件同时发生的概率 \(P(A\cap B)\)。</p>
+        <p><b>边际概率</b>：单一事件发生的概率，由所有含该事件的联合概率求和：</p>
+        <div class="math-block">\[P(A)=\sum_{j=1}^{k}P(A\cap B_j)\]</div>
+        <p>其中 \(B_1,\dots,B_k\) 互斥且完备。</p>
+        <p class="src">PPT p.14–19</p></div></div>
+    </div>
+
+    <h3 class="sec">事件关系与法则 <small>Rules</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag prop">法则</span>互斥与完备</div><div class="card-b">
+        <ul><li><b>互斥（mutually exclusive）</b>：不能同时发生，\(P(A\cap B)=0\)。</li>
+        <li><b>完备（collectively exhaustive）</b>：至少一个必发生，覆盖整个样本空间。</li>
+        <li>若 \(A,B\) 既互斥又完备，则 \(P(A)+P(B)=1\)。</li></ul>
+        <p class="src">PPT p.17–18</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">定理</span>一般加法规则</div><div class="card-b">
+        <div class="math-block">\[P(A\cup B)=P(A)+P(B)-P(A\cap B)\]</div>
+        <p>若 \(A,B\) 互斥，简化为 \(P(A\cup B)=P(A)+P(B)\)。</p>
+        <p class="src">PPT p.20–21</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">定理</span>条件概率与乘法规则</div><div class="card-b">
+        <div class="math-block">\[P(A\mid B)=\frac{P(A\cap B)}{P(B)},\quad P(B\mid A)=\frac{P(A\cap B)}{P(A)}\]</div>
+        <p><b>一般乘法规则</b>：</p>
+        <div class="math-block">\[P(A\cap B)=P(A\mid B)P(B)=P(B\mid A)P(A)\]</div>
+        <p class="src">PPT p.22–27</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">判定</span>统计独立性</div><div class="card-b">
+        <p>\(A,B\) 独立当且仅当</p>
+        <div class="math-block">\[P(A\mid B)=P(A)\quad\text{或}\quad P(B\mid A)=P(B)\]</div>
+        <p>等价于 \(P(A\cap B)=P(A)P(B)\)。</p>
+        <p class="src">PPT p.28–32</p></div></div>
+    </div>
+
+    <h3 class="sec">计数规则 <small>Counting Rules</small></h3>
+    <div class="card"><div class="card-h"><span class="tag prop">5 条规则</span>排列与组合</div><div class="card-b">
+      <table class="formula">
+        <tr><th>规则</th><th>公式</th><th>适用</th></tr>
+        <tr><td>1</td><td>\(k^n\)</td><td>\(n\) 次试验，每次 \(k\) 种互斥完备结果</td></tr>
+        <tr><td>2</td><td>\(k_1k_2\cdots k_n\)</td><td>第 \(i\) 次试验有 \(k_i\) 种结果</td></tr>
+        <tr><td>3</td><td>\(n!=n(n-1)\cdots 1\)</td><td>\(n\) 个物品全排列（\(0!=1\)）</td></tr>
+        <tr><td>4 · 排列</td><td>\({}_nP_X=\dfrac{n!}{(n-X)!}\)</td><td>从 \(n\) 个中选 \(X\) 个<b>排序</b></td></tr>
+        <tr><td>5 · 组合</td><td>\({}_nC_X=\dfrac{n!}{X!(n-X)!}\)</td><td>从 \(n\) 个中选 \(X\) 个<b>不计顺序</b></td></tr>
+      </table>
+      <p class="src">PPT p.33–37</p></div></div>
+
+    <div class="gal-box"><button class="load-btn" data-ch="2" data-kind="ppt"></button><div class="gallery" id="g-2-ppt"></div></div>
+  </section>
+
+  <!-- ==================== TOPIC 3 ==================== -->
+  <section class="chapter" id="t3" data-ch="3">
+    <div class="ch-head"><div class="ch-num">3</div><h2>Discrete &amp; Continuous Probability Distributions 概率分布</h2><span class="sub">57 张幻灯片</span></div>
+    <div class="ch-meta">源文件 <code>Topic 3 Discrete &amp; Continuous Probability Distributions.pptx</code></div>
+    <div class="toc"><span>随机变量</span><span>期望与方差</span><span>二项分布</span><span>连续分布</span><span>正态分布</span><span>标准化</span></div>
+
+    <h3 class="sec">离散随机变量 <small>Discrete</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>离散概率分布</div><div class="card-b">
+        <p>把所有可能数值结果与其发生概率互斥地列出；概率来自先验知识或经验方法。</p>
+        <p>概率分布构成一个理论模型，可据此推导相关事件的概率与统计量。</p>
+        <p class="src">PPT p.4–6</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>期望（均值）</div><div class="card-b">
+        <p>所有可能值的加权平均，以概率为权重。</p>
+        <div class="math-block">\[\mu=E(X)=\sum_{i=1}^{N}x_i\,P(X=x_i)\]</div>
+        <p class="src">PPT p.7</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>方差与标准差</div><div class="card-b">
+        <div class="math-block">\[\sigma^2=\sum_{i=1}^{N}[x_i-E(X)]^2P(X=x_i)\]</div>
+        <p>\(E(X^2)-[E(X)]^2\) 是常用等价形式；\(\sigma=\sqrt{\sigma^2}\)。</p>
+        <p class="src">PPT p.8</p></div></div>
+    </div>
+
+    <h3 class="sec">二项分布 <small>Binomial</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">条件</span>二项分布的四个条件</div><div class="card-b">
+        <ol><li>固定 \(n\) 次相同试验；</li><li>每次只有两个互斥结果（成功/失败）；</li><li>每次成功概率 \(\pi\) 恒定；</li><li>各次试验相互独立。</li></ol>
+        <p class="src">PPT p.13–15</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">公式</span>二项概率质量函数</div><div class="card-b">
+        <div class="math-block">\[P(X=x)=\binom{n}{x}\pi^{x}(1-\pi)^{n-x}=\frac{n!}{x!(n-x)!}\pi^{x}(1-\pi)^{n-x}\]</div>
+        <p>其中 \(\binom{n}{x}\) 为 \(n\) 次中 \(x\) 次成功的组合数。</p>
+        <p class="src">PPT p.16</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">公式</span>二项的均值与方差</div><div class="card-b">
+        <div class="math-block">\[\mu=n\pi,\qquad \sigma^2=n\pi(1-\pi),\qquad \sigma=\sqrt{n\pi(1-\pi)}\]</div>
+        <p class="src">PPT p.21–22</p></div></div>
+    </div>
+
+    <h3 class="sec">正态分布 <small>Normal</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>正态密度函数</div><div class="card-b">
+        <div class="math-block">\[f(x)=\frac{1}{\sqrt{2\pi}\,\sigma}e^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2},\qquad -\infty&lt;x&lt;\infty\]</div>
+        <p>记作 \(X\sim N(\mu,\sigma^2)\)。</p>
+        <p class="src">PPT p.32</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">性质</span>正态曲线特征</div><div class="card-b">
+        <ul><li>钟形，关于 \(x=\mu\) 对称；</li><li>均值 = 中位数 = 众数；</li><li>离散程度由 \(\sigma\) 决定；</li><li>理论范围 \((-\infty,+\infty)\)。</li></ul>
+        <p class="src">PPT p.33</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">经验法则</span>68–95–99.7</div><div class="card-b">
+        <div class="math-block">\[P(\mu-\sigma\le X\le\mu+\sigma)\approx 0.68\]</div>
+        <div class="math-block">\[P(\mu-2\sigma\le X\le\mu+2\sigma)\approx 0.95\]</div>
+        <div class="math-block">\[P(\mu-3\sigma\le X\le\mu+3\sigma)\approx 0.997\]</div>
+        <p class="src">PPT p.34</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>标准化 Z</div><div class="card-b">
+        <p>若 \(Z\sim N(0,1)\) 为标准正态，则对任意 \(X\sim N(\mu,\sigma^2)\)：</p>
+        <div class="math-block">\[Z=\frac{X-\mu}{\sigma}\sim N(0,1)\]</div>
+        <p>步骤：\(X\to X-\mu\to Z=\dfrac{X-\mu}{\sigma}\)。反求 \(X=\mu+Z\sigma\)。</p>
+        <p class="src">PPT p.38–54</p></div></div>
+    </div>
+    <div class="note">正态分布的重要性：统计推断的基础（通过中心极限定理），并可在大样本下近似二项等离散分布（Topic 4、7 会用到）。<span class="src">PPT p.55</span></div>
+
+    <div class="gal-box"><button class="load-btn" data-ch="3" data-kind="ppt"></button><div class="gallery" id="g-3-ppt"></div></div>
+  </section>
+
+  <!-- ==================== TOPIC 4 ==================== -->
+  <section class="chapter" id="t4" data-ch="4">
+    <div class="ch-head"><div class="ch-num">4</div><h2>Sampling Distributions 抽样分布</h2><span class="sub">30 张幻灯片</span></div>
+    <div class="ch-meta">源文件 <code>GE2262_Topic 4 Sampling Distributions.pptx</code></div>
+    <div class="toc"><span>样本均值的抽样分布</span><span>标准误</span><span>正态总体</span><span>中心极限定理</span></div>
+
+    <h3 class="sec">样本均值的抽样分布 <small>Sampling Distribution of the Mean</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>抽样分布</div><div class="card-b">
+        <p>样本均值 \(\bar X\) 本身是随机变量，其概率分布称为 \(\bar X\) 的<b>抽样分布</b>。</p>
+        <p>例：总体年龄 \(24,26,28,30\)，\(\mu=27,\ \sigma=2.236\)；每次有放回抽 \(n=2\)，共 16 个样本均值，其分布呈钟形。</p>
+        <p class="src">PPT p.3, p.9–15</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>均值的两大性质</div><div class="card-b">
+        <div class="math-block">\[\mu_{\bar X}=\mu\]</div>
+        <div class="math-block">\[\sigma_{\bar X}=\frac{\sigma}{\sqrt n}\quad(\text{标准误})\]</div>
+        <p>样本均值无偏；标准误随 \(n\) 增大而减小。前者对有/无放回（无偏抽样）都成立，后者适用于有放回或大总体无放回。</p>
+        <p class="src">PPT p.16</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">性质</span>来自正态总体</div><div class="card-b">
+        <p>若 \(X\sim N(\mu,\sigma^2)\)，则对任意样本量 \(n\)：</p>
+        <div class="math-block">\[\bar X\sim N\!\left(\mu,\frac{\sigma^2}{n}\right)\]</div>
+        <p>这是正态总体抽样的特有性质。</p>
+        <p class="src">PPT p.17–19</p></div></div>
+    </div>
+
+    <h3 class="sec">中心极限定理 <small>Central Limit Theorem</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag thm">定理</span>CLT</div><div class="card-b">
+        <p>当样本量足够大时，<b>无论总体分布如何</b>，样本均值的抽样分布都近似正态：</p>
+        <div class="math-block">\[\bar X\ \xrightarrow{\text{approx}}\ N\!\left(\mu,\frac{\sigma^2}{n}\right)\]</div>
+        <p>经验法则：多数分布 \(n\ge 30\) 即视为"足够大"；\(n\) 越大近似越好。</p>
+        <p class="src">PPT p.20–26</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">例题</span>CLT 的应用</div><div class="card-b">
+        <p>体重 \(X\sim N(140,20^2)\)，求 \(n=20\) 的样本均值超过 150 lb 的概率。</p>
+        <div class="math-block">\[\bar X\sim N\!\left(140,\left(\tfrac{20}{\sqrt{20}}\right)^2\right)\]</div>
+        <div class="math-block">\[P(\bar X&gt;150)=P\!\left(Z&gt;\frac{150-140}{20/\sqrt{20}}\right)=P(Z&gt;2.236)=0.0125\]</div>
+        <p class="src">PPT p.27–30</p></div></div>
+    </div>
+
+    <div class="gal-box"><button class="load-btn" data-ch="4" data-kind="ppt"></button><div class="gallery" id="g-4-ppt"></div></div>
+  </section>
+
+  <!-- ==================== TOPIC 5 ==================== -->
+  <section class="chapter" id="t5" data-ch="5">
+    <div class="ch-head"><div class="ch-num">5</div><h2>Confidence Interval Estimation 置信区间估计</h2><span class="sub">40 张幻灯片</span></div>
+    <div class="ch-meta">源文件 <code>Topic 5_p21_correction_Confidence Interval Estimation.pptx</code></div>
+    <div class="toc"><span>点估计</span><span>置信区间</span><span>σ 已知 (Z)</span><span>t 分布</span><span>σ 未知 (t)</span><span>样本量</span></div>
+
+    <h3 class="sec">置信区间基础 <small>Confidence Interval</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>点估计与置信区间</div><div class="card-b">
+        <p><b>点估计</b>：用样本统计量（如 \(\bar X\)）单点估计未知的总体参数（如 \(\mu\)）。</p>
+        <p><b>置信区间</b>：基于一个样本给出数值范围，考虑抽样变异（标准误），以置信水平 \(100(1-\alpha)\%\) 表述。永远不能 100% 确定。</p>
+        <p class="src">PPT p.4–6</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">决策树</span>该用 Z 还是 t？</div><div class="card-b">
+        <table class="formula"><tr><th>总体</th><th>\(\sigma\) 已知</th><th>\(\sigma\) 未知</th></tr>
+        <tr><td>正态</td><td>\(Z\) 分布</td><td>\(t\) 分布</td></tr>
+        <tr><td>非正态，大样本 \(n\ge30\)</td><td>\(Z\) 分布</td><td>\(t\) 分布</td></tr></table>
+        <p>非正态且小样本 \(n&lt;30\)：不适用上述常规方法。</p>
+        <p class="src">PPT p.7</p></div></div>
+    </div>
+
+    <h3 class="sec">σ 已知：Z 区间 <small>Known σ</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>置信区间公式</div><div class="card-b">
+        <div class="math-block">\[\bar X\ \pm\ Z_{\alpha/2}\,\frac{\sigma}{\sqrt n}\]</div>
+        <p>其中 \(Z_{\alpha/2}\) 是标准正态上尾概率为 \(\alpha/2\) 的临界值，</p>
+        <div class="math-block">\[E=Z_{\alpha/2}\frac{\sigma}{\sqrt n}\quad(\text{抽样误差 / 边际误差})\]</div>
+        <p class="src">PPT p.8–9</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">推导</span>区间从哪里来</div><div class="card-b">
+        <div class="math-block">\[P\!\left(-Z_{\alpha/2}\le\frac{\bar X-\mu}{\sigma/\sqrt n}\le Z_{\alpha/2}\right)=1-\alpha\]</div>
+        <div class="math-block">\[\Longrightarrow\ P\!\left(\bar X-Z_{\alpha/2}\tfrac{\sigma}{\sqrt n}\le\mu\le\bar X+Z_{\alpha/2}\tfrac{\sigma}{\sqrt n}\right)=1-\alpha\]</div>
+        <p class="src">PPT p.10</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag">解释</span>频率学派解读</div><div class="card-b">
+        <p>相对频率解释：长期来看，用该方法构造的所有区间中 \(100(1-\alpha)\%\) 会覆盖真实 \(\mu\)。</p>
+        <p>特定区间要么覆盖、要么不覆盖，<b>不再有概率可言</b>——"95% 确信"指的是方法的长期正确率。</p>
+        <p class="src">PPT p.11–13</p></div></div>
+    </div>
+
+    <h3 class="sec">σ 未知：t 分布 <small>Student's t</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>样本标准差与 t 统计量</div><div class="card-b">
+        <div class="math-block">\[S=\sqrt{\frac{\sum_{i=1}^{n}(X_i-\bar X)^2}{n-1}}\]</div>
+        <p>当 \(\sigma\) 未知时，用 \(S\) 估计，统计量不再服从标准正态：</p>
+        <div class="math-block">\[T=\frac{\bar X-\mu}{S/\sqrt n}\sim t(\nu),\qquad \nu=n-1\]</div>
+        <p class="src">PPT p.18–20</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">密度</span>t 分布</div><div class="card-b">
+        <div class="math-block">\[f(t)=\frac{\Gamma\!\left(\frac{\nu+1}{2}\right)}{\sqrt{\nu\pi}\,\Gamma\!\left(\frac{\nu}{2}\right)}\left(1+\frac{t^2}{\nu}\right)^{-\frac{\nu+1}{2}}\]</div>
+        <p>均值 \(0\)（\(\nu&gt;1\)），方差 \(\dfrac{\nu}{\nu-2}\)（\(\nu&gt;2\)）；钟形、关于 0 对称，尾部比正态更厚；\(\nu\to\infty\) 时趋近 \(N(0,1)\)。</p>
+        <p class="src">PPT p.19–24</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>σ 未知的置信区间</div><div class="card-b">
+        <div class="math-block">\[\bar X\ \pm\ t_{\alpha/2,\,n-1}\,\frac{S}{\sqrt n}\]</div>
+        <p>自由度 \(\nu=n-1\)（因估计 \(\bar X\) 损失 1 个自由度）。</p>
+        <p>例：25 名经纪人月薪均值 80K、标准差 16K，95% CI：\(80\pm2.0639\times\frac{16}{5}=[73.396,86.604]\)。</p>
+        <p class="src">PPT p.26–31</p></div></div>
+    </div>
+
+    <h3 class="sec">影响区间宽度与样本量 <small>Precision &amp; Sample Size</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag prop">性质</span>宽度影响因素</div><div class="card-b">
+        <ul><li>\(n\uparrow\Rightarrow \sigma/\sqrt n\downarrow\Rightarrow\) 区间变窄；</li>
+        <li>置信度 \((1-\alpha)\uparrow\Rightarrow |Z|\text{ 或 }|t|\uparrow\Rightarrow\) 区间变宽；</li>
+        <li>\(\bar X\) 只影响区间<b>位置</b>，不影响宽度。</li></ul>
+        <p class="src">PPT p.17, p.29</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">公式</span>确定样本量</div><div class="card-b">
+        <p>给定边际误差 \(E\) 与置信水平，解 \(E=Z_{\alpha/2}\dfrac{\sigma}{\sqrt n}\) 得：</p>
+        <div class="math-block">\[n=\left(\frac{Z_{\alpha/2}\,\sigma}{E}\right)^2\]</div>
+        <p>\(\sigma\) 未知时：用类似研究的样本标准差估计；无数据时用 \(\sigma\approx\text{range}/4\)。结果向上取整。</p>
+        <p class="src">PPT p.32–40</p></div></div>
+    </div>
+
+    <div class="gal-box"><button class="load-btn" data-ch="5" data-kind="ppt"></button><div class="gallery" id="g-5-ppt"></div></div>
+  </section>
+
+  <!-- ==================== TOPIC 6 ==================== -->
+  <section class="chapter" id="t6" data-ch="6">
+    <div class="ch-head"><div class="ch-num">6</div><h2>Hypothesis Testing 假设检验</h2><span class="sub">48 张幻灯片</span></div>
+    <div class="ch-meta">源文件 <code>Topic_6_Hypothesis_Testing__Student_.pdf.pdf</code> · 用样本证据对总体参数作决策</div>
+    <div class="toc"><span>原假设与备择假设</span><span>拒绝域与 α</span><span>Z / t 统计量</span><span>p 值</span><span>两类错误</span><span>例题与陷阱</span></div>
+
+    <h3 class="sec">假设检验基础 <small>Foundation</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>统计假设</div><div class="card-b">
+        <p>研究或商业问题先转化为可检验的陈述。<b>统计假设</b>是关于<b>总体参数</b>的断言，如总体均值 \(\mu\)、标准差 \(\sigma\) 或比例 \(\pi\)。</p>
+        <p>例："全班平均 GPA 是 3.5"、"通过期中的学生比例是 0.9"。</p>
+        <p class="src">PPT p.3–4</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>四步流程</div><div class="card-b">
+        <ol>
+          <li><b>定义假设</b>（原假设 / 备择假设）；</li>
+          <li><b>收集数据并确定拒绝域</b>；</li>
+          <li><b>计算检验统计量</b>；</li>
+          <li><b>作统计决策</b>。</li>
+        </ol>
+        <p>逻辑：设定 \(H_0:\mu=3.5\) → 随机抽样 → 算样本统计量 \(\bar X\) → 若 \(H_0\) 为真时 \(\bar X\) 不太可能出现，则<b>拒绝 \(H_0\)</b>。</p>
+        <p class="src">PPT p.5–6</p></div></div>
+    </div>
+
+    <h3 class="sec">Step 1：定义假设 <small>Null &amp; Alternative</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>原假设 \(H_0\)</div><div class="card-b">
+        <ul><li>总是关于<b>总体参数</b>（\(\mu\)）而非样本统计量（\(\bar X\)）；</li>
+        <li>总是包含<b>"=" 号</b>；</li><li>检验开始时<b>假定为真</b>；</li>
+        <li>类似"无罪推定"：需数值证据才能推翻；</li>
+        <li>最终决策只有"拒绝"或"不拒绝"两种。</li></ul>
+        <p>例（麦片装填）：\(H_0:\mu=368\ \text{g}\)。</p>
+        <p class="src">PPT p.7–8</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>备择假设 \(H_1\)</div><div class="card-b">
+        <ul><li>与 \(H_0\) <b>相反</b>；</li><li>从<b>不含 "=" 号</b>；</li>
+        <li>与 \(H_0\) 互斥且合起来穷尽所有可能。</li></ul>
+        <table class="formula"><tr><th>检验类型</th><th>原假设</th><th>备择假设</th></tr>
+        <tr><td>双尾 Two-tail</td><td>\(H_0:\mu=\mu_0\)</td><td>\(H_1:\mu\ne\mu_0\)</td></tr>
+        <tr><td>下尾 Lower-tail</td><td>\(H_0:\mu\ge\mu_0\)</td><td>\(H_1:\mu&lt;\mu_0\)</td></tr>
+        <tr><td>上尾 Upper-tail</td><td>\(H_0:\mu\le\mu_0\)</td><td>\(H_1:\mu&gt;\mu_0\)</td></tr></table>
+        <p>例（顾客投诉装填不足）：\(H_0:\mu\ge368,\quad H_1:\mu&lt;368\)。</p>
+        <p class="src">PPT p.9–10</p></div></div>
+    </div>
+
+    <h3 class="sec">Step 2：拒绝域 <small>Rejection Region</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>显著性水平 \(\alpha\)</div><div class="card-b">
+        <p><b>拒绝域</b>：当 \(H_0\) 为真时，检验统计量不太可能取到的值的集合。</p>
+        <p>其大小由研究者在检验开始前选定，即<b>显著性水平 \(\alpha\)</b>（常用 0.01、0.05、0.10）。它决定临界值，并控制<b>第一类错误</b>的概率——即错误拒绝真实 \(H_0\) 的可接受风险。</p>
+        <p class="src">PPT p.13</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">决策树</span>该用 Z 还是 t？</div><div class="card-b">
+        <table class="formula"><tr><th>总体分布</th><th>\(\sigma\) 已知</th><th>\(\sigma\) 未知</th></tr>
+        <tr><td>正态</td><td>\(Z\) 分布</td><td>\(t\) 分布</td></tr>
+        <tr><td>非正态，大样本 \(n\ge30\)</td><td>\(Z\) 分布</td><td>\(t\) 分布</td></tr></table>
+        <p>非正态且小样本 \(n&lt;30\) 不适用上述常规方法（大样本时由中心极限定理保证 \(\bar X\) 近似正态）。</p>
+        <p class="src">PPT p.12</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>拒绝域的位置</div><div class="card-b">
+        <p>拒绝域位置由备择假设决定：</p>
+        <table class="formula"><tr><th>检验</th><th>\(\bar X\) 需</th><th>\(Z\) 需</th><th>拒绝域</th></tr>
+        <tr><td>双尾</td><td>显著不同于 \(\mu_0\)</td><td>显著不同于 0</td><td>两侧各 \(\alpha/2\)</td></tr>
+        <tr><td>下尾</td><td>显著小于 \(\mu_0\)</td><td>显著小于 0</td><td>左侧 \(\alpha\)</td></tr>
+        <tr><td>上尾</td><td>显著大于 \(\mu_0\)</td><td>显著大于 0</td><td>右侧 \(\alpha\)</td></tr></table>
+        <p>双尾临界值为 \(\pm Z_{\alpha/2}\)；下尾为 \(-Z_{\alpha}\)；上尾为 \(+Z_{\alpha}\)。</p>
+        <p class="src">PPT p.14–15</p></div></div>
+    </div>
+
+    <h3 class="sec">Step 3：检验统计量 <small>Test Statistic</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>\(Z\) 统计量（\(\sigma\) 已知）</div><div class="card-b">
+        <p>条件：\(\sigma\) 已知；总体正态 \(\Rightarrow \bar X\sim N\!\left(\mu_{\bar X},\left(\frac{\sigma}{\sqrt n}\right)^2\right)\)；若总体非正态但 \(n\ge30\)，由 CLT 同样成立。</p>
+        <div class="math-block">\[Z=\frac{\bar X-\mu_{\bar X}}{\sigma_{\bar X}}=\frac{\bar X-\mu_0}{\sigma/\sqrt n}\]</div>
+        <p>把样本均值化为"无尺度"的值，判断它离假设的总体均值是否足够远。</p>
+        <p class="src">PPT p.16</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>\(t\) 统计量（\(\sigma\) 未知）</div><div class="card-b">
+        <p>条件：\(\sigma\) 未知（用 \(S\) 估计）；总体正态，或非正态但 \(n\ge30\) 由 CLT 保证。</p>
+        <div class="math-block">\[t=\frac{\bar X-\mu_{\bar X}}{S_{\bar X}}=\frac{\bar X-\mu_0}{S/\sqrt n}\ \sim\ t(n-1)\]</div>
+        <p>自由度为 \(n-1\)（因用 \(S\) 估计 \(\sigma\) 损失 1 个自由度）。</p>
+        <p class="src">PPT p.17</p></div></div>
+    </div>
+
+    <h3 class="sec">Step 4：统计决策 <small>Critical Value &amp; p-value</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag prop">方法一</span>临界值法</div><div class="card-b">
+        <ol><li>由显著性水平 \(\alpha\) 查 \(Z\) 或 \(t\) 表得临界值；</li>
+        <li>设定决策规则（拒绝域）；</li>
+        <li>若检验统计量落入拒绝域则<b>拒绝 \(H_0\)</b>，否则<b>不拒绝 \(H_0\)</b>。</li></ol>
+        <p class="src">PPT p.18</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">方法二</span>p 值法</div><div class="card-b">
+        <p><b>p 值</b>：在 \(H_0\) 为真的前提下，得到与观测样本统计量一样极端或更极端的检验统计量的概率。</p>
+        <div class="math-block">\[p\text{-value}&lt;\alpha\ \Longrightarrow\ \text{拒绝 }H_0;\qquad p\text{-value}\ge\alpha\ \Longrightarrow\ \text{不拒绝 }H_0\]</div>
+        <p class="src">PPT p.19</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>三种检验的 p 值</div><div class="card-b">
+        <table class="formula"><tr><th>检验</th><th>p 值</th></tr>
+        <tr><td>双尾 \(H_1:\mu\ne\mu_0\)</td><td>\(P(Z\le -|z|)+P(Z\ge|z|)\)</td></tr>
+        <tr><td>下尾 \(H_1:\mu&lt;\mu_0\)</td><td>\(P(Z\le z)\)</td></tr>
+        <tr><td>上尾 \(H_1:\mu&gt;\mu_0\)</td><td>\(P(Z\ge z)\)</td></tr></table>
+        <p>其中 \(z\) 为观测到的检验统计量；\(t\) 检验同理，只是改用 \(t\) 分布。</p>
+        <p class="src">PPT p.20–21</p></div></div>
+    </div>
+
+    <div class="note blue"><b>永远不能"证明" <small>p.22</small></b>：决策只基于一个样本，没有 100% 把握断言 \(H_0\) 的真假。无论拒绝还是不拒绝，都始终承担犯错风险。统计上只说"拒绝 \(H_0\)"或"不拒绝 \(H_0\)"，绝不宣称任一假设被证明为真或假。</div>
+
+    <h3 class="sec">两类错误与检验功效 <small>Type I / II Error</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>决策与真相对照表</div><div class="card-b">
+        <table class="formula"><tr><th>决策 \ 真相</th><th>\(H_0\) 真</th><th>\(H_0\) 假</th></tr>
+        <tr><td>不拒绝 \(H_0\)</td><td>置信水平 \(1-\alpha\) ✓</td><td>第二类错误 \(\beta\)</td></tr>
+        <tr><td>拒绝 \(H_0\)</td><td>第一类错误 \(\alpha\)</td><td>检验功效 \(1-\beta\) ✓</td></tr></table>
+        <p class="src">PPT p.23</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>第一类错误与 \(\alpha\)</div><div class="card-b">
+        <p><b>第一类错误</b>：拒绝了一个真实的原假设。</p>
+        <div class="math-block">\[\alpha=P(\text{拒绝 }H_0\mid H_0\ \text{为真})\]</div>
+        <p>也称<b>显著性水平</b>，由研究者事先设定；\(1-\alpha\) 为置信水平。</p>
+        <p class="src">PPT p.24</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>第二类错误与 \(\beta\)</div><div class="card-b">
+        <p><b>第二类错误</b>：未能拒绝一个虚假的原假设。</p>
+        <div class="math-block">\[\beta=P(\text{不拒绝 }H_0\mid H_0\ \text{为假})\]</div>
+        <p>\(1-\beta\) 称为<b>检验功效（power of the test）</b>。</p>
+        <p class="src">PPT p.24</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">性质</span>如何降低 \(\beta\)</div><div class="card-b">
+        <p>理想上两类错误都越小越好，但 \(\alpha\) 通常事先固定；\(\beta\) 依赖被检验参数的真实值，在拒绝 \(H_0\) 时往往未知。</p>
+        <ul><li><b>增大 \(\alpha\)</b>：当第二类错误代价高于第一类错误时可采用；</li>
+        <li><b>增大样本量 \(n\)</b>：资源充足时更优，可在不抬高 \(\alpha\) 的前提下减小 \(\beta\)。</li></ul>
+        <p class="src">PPT p.25</p></div></div>
+    </div>
+
+    <h3 class="sec">\(\sigma\) 已知：\(Z\) 检验 <small>Known σ</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>单总体均值的 \(Z\) 检验</div><div class="card-b">
+        <p>条件：\(\sigma\) 已知；总体正态，或非正态但 \(n\ge30\)（CLT）。</p>
+        <div class="math-block">\[Z=\frac{\bar X-\mu_0}{\sigma/\sqrt n}\]</div>
+        <p>由 \(Z\) 表按 \(\alpha\) 取临界值，双尾为 \(\pm Z_{\alpha/2}\)。</p>
+        <p class="src">PPT p.26</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">例题</span>麦片装填（双尾）</div><div class="card-b">
+        <p>\(n=25,\ \bar X=364.5\ \text{g},\ \sigma=15\ \text{g},\ \alpha=0.05\)，检验平均重量是否为 368 g。</p>
+        <div class="math-block">\[H_0:\mu=368,\qquad H_1:\mu\ne368,\qquad \text{临界值}=\pm1.96\]</div>
+        <div class="math-block">\[Z=\frac{364.5-368}{15/\sqrt{25}}=-1.17\ \Rightarrow\ \text{不拒绝 }H_0\]</div>
+        <div class="math-block">\[p=2P(Z\le-1.17)+P(Z\ge1.17)=2\times0.1210=0.242&gt;0.05\]</div>
+        <p>结论：没有证据表明真实平均重量不是 368 g。</p>
+        <p class="src">PPT p.27–29</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">练习</span>改为下尾检验</div><div class="card-b">
+        <p>若关心"装填<b>不足</b> 368 g"：\(H_0:\mu\ge368,\ H_1:\mu&lt;368\)。</p>
+        <div class="math-block">\[\text{临界值}=-1.645\ (\alpha=0.05),\qquad Z=-1.17\ \Rightarrow\ \text{不拒绝 }H_0\]</div>
+        <div class="math-block">\[p=P(Z\le-1.17)=0.1210&gt;0.05\]</div>
+        <p class="src">PPT p.30–32</p></div></div>
+    </div>
+
+    <h3 class="sec">\(\sigma\) 未知：\(t\) 检验 <small>Unknown σ</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>单总体均值的 \(t\) 检验</div><div class="card-b">
+        <p>条件：\(\sigma\) 未知，用样本标准差 \(S\) 替代；总体正态，或非正态但 \(n\ge30\)（CLT）。</p>
+        <div class="math-block">\[t=\frac{\bar X-\mu_0}{S/\sqrt n}\ \sim\ t(n-1)\]</div>
+        <p>由 \(t\) 表按自由度 \(n-1\) 与 \(\alpha\) 取临界值。</p>
+        <p class="src">PPT p.33</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">例题</span>牛奶灌装（双尾）</div><div class="card-b">
+        <p>\(n=40,\ \bar X=1.03\ \text{L},\ S=0.08\ \text{L},\ \alpha=0.10,\ \mathrm{df}=39\)，检验是否每瓶 1 L。</p>
+        <div class="math-block">\[H_0:\mu=1,\qquad H_1:\mu\ne1,\qquad \text{临界值}=\pm1.6849\]</div>
+        <div class="math-block">\[t=\frac{1.03-1}{0.08/\sqrt{40}}=2.37\ \Rightarrow\ \text{拒绝 }H_0\]</div>
+        <div class="math-block">\[p=2P(t\ge2.37)\in(0.02,0.05);\qquad \text{Excel T.DIST}:p=0.0228&lt;0.10\]</div>
+        <p>结论：有证据表明真实平均灌装量不是 1 L。</p>
+        <p class="src">PPT p.34–36</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">练习</span>改为上尾检验</div><div class="card-b">
+        <p>若检验"平均灌装量<b>多于</b> 1 L"：\(H_0:\mu\le1,\ H_1:\mu&gt;1\)。</p>
+        <div class="math-block">\[\text{临界值}=+1.3036\ (\alpha=0.10,\ \mathrm{df}=39),\qquad t=2.37\ \Rightarrow\ \text{拒绝 }H_0\]</div>
+        <div class="math-block">\[p=P(t\ge2.37)\in(0.01,0.025);\qquad \text{Excel T.DIST}:p=0.0114\]</div>
+        <p class="src">PPT p.37–39</p></div></div>
+    </div>
+
+    <h3 class="sec">综合练习与伦理 <small>Exercises &amp; Ethics</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag prop">例题</span>冰点法测掺水（\(n=14\)）</div><div class="card-b">
+        <p>天然牛奶冰点 \(\mu=-0.545^\circ\mathrm C\)；抽 14 瓶，\(\bar X=-0.550\)，\(S=0.016\)，\(\alpha=0.05\)。\(\sigma\) 未知且 \(n&lt;30\)，需假设总体近似正态，用 \(t(13)\)：</p>
+        <div class="math-block">\[H_0:\mu=-0.545,\qquad H_1:\mu\ne-0.545,\qquad \text{临界值}=\pm2.1604\]</div>
+        <div class="math-block">\[t=\frac{-0.550-(-0.545)}{0.016/\sqrt{14}},\qquad p=2P(|t_{13}|\ge|t|)\]</div>
+        <p class="src">PPT p.40–43</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">对比</span>样本量改为 \(n=144\)</div><div class="card-b">
+        <p>若样本均值与标准差不变而 \(n=144\ge30\)，由 CLT 可用 \(Z\) 近似（\(\sigma\) 仍未知，大样本下 \(S\) 替代），临界值变为 \(\pm1.96\)。样本量改变会同时影响<b>分布选择、临界值与检验功效</b>。</p>
+        <p class="src">PPT p.44–46</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag">清单</span>潜在陷阱</div><div class="card-b">
+        <ol><li>研究目标如何翻译为 \(H_0\) 与 \(H_1\)？</li>
+        <li>该用双尾还是单尾检验？</li>
+        <li>能否从目标总体中抽取随机样本？</li>
+        <li>应以什么显著性水平进行检验？</li>
+        <li>最终能得出什么结论与解释？</li></ol>
+        <p class="src">PPT p.47</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag">伦理</span>伦理问题高发区</div><div class="card-b">
+        <ul><li>实验中使用人类受试者；</li><li>数据收集方法；</li>
+        <li>检验类型的选择（单尾 / 双尾）；</li><li>显著性水平的选择；</li>
+        <li>数据的清洗与丢弃；</li><li>隐瞒相关发现不予报告。</li></ul>
+        <p class="src">PPT p.48</p></div></div>
+    </div>
+
+    <div class="gal-box"><button class="load-btn" data-ch="6" data-kind="ppt"></button><div class="gallery" id="g-6-ppt"></div></div>
+  </section>
+
+  <!-- ==================== TOPIC 7 ==================== -->
+  <section class="chapter" id="t7" data-ch="7">
+    <div class="ch-head"><div class="ch-num">7</div><h2>Inference for the Proportion 比例的统计推断</h2><span class="sub">33 张幻灯片</span></div>
+    <div class="ch-meta">源文件 <code>Topic 7 Inference for the Proportion_v2 (1).pptx</code></div>
+    <div class="toc"><span>样本比例</span><span>抽样分布</span><span>正态近似</span><span>置信区间</span><span>样本量</span><span>假设检验</span></div>
+
+    <h3 class="sec">样本比例的抽样分布 <small>Sampling Distribution of p</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag def">定义</span>样本比例</div><div class="card-b">
+        <p>\(n\) 个观测中属于某类别（成功）的个数为 \(Y\)，则样本比例</p>
+        <div class="math-block">\[p=\frac{Y}{n}\]</div>
+        <p>其中 \(Y\sim B(n,\pi)\)，\(\pi\) 为总体比例。</p>
+        <p class="src">PPT p.4–6</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>比例的抽样分布</div><div class="card-b">
+        <div class="math-block">\[\mu_p=\pi,\qquad \sigma_p=\sqrt{\frac{\pi(1-\pi)}{n}}\]</div>
+        <p>样本比例 \(p\) 是总体比例 \(\pi\) 的<b>无偏估计</b>。\(p=\frac{\sum X_i}{n}\) 其实是样本均值的一个特例（\(X_i\in\{0,1\}\)）。</p>
+        <p class="src">PPT p.7–11</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">定理</span>正态近似条件与标准化</div><div class="card-b">
+        <p>大样本条件：\(n\ge30,\ n\pi\ge5,\ n(1-\pi)\ge5\)。此时由 CLT：</p>
+        <div class="math-block">\[Z=\frac{p-\pi}{\sqrt{\pi(1-\pi)/n}}\ \approx\ N(0,1)\]</div>
+        <p class="src">PPT p.12–16</p></div></div>
+    </div>
+
+    <h3 class="sec">比例的置信区间与样本量 <small>CI &amp; Sample Size</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>比例置信区间</div><div class="card-b">
+        <p>\(\pi\) 未知，标准误估计为 \(S_p=\sqrt{\dfrac{p(1-p)}{n}}\)，条件用 \(np\ge5,\ n(1-p)\ge5\) 验证：</p>
+        <div class="math-block">\[p\ \pm\ Z_{\alpha/2}\sqrt{\frac{p(1-p)}{n}}\]</div>
+        <p>若下界 &lt; 0 则改为 0；若上界 &gt; 1 则改为 1。</p>
+        <p class="src">PPT p.17–22</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">性质</span>宽度影响因素</div><div class="card-b">
+        <ul><li>\(p(1-p)\) 在 \(p=0.5\) 最大 → 区间最宽；\(p\) 靠近 0 或 1 时变窄；</li>
+        <li>置信度越高 → \(|Z|\) 越大 → 越宽；</li><li>\(n\uparrow\Rightarrow\) 越窄。</li></ul>
+        <p class="src">PPT p.22</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">公式</span>比例的样本量</div><div class="card-b">
+        <div class="math-block">\[E=Z_{\alpha/2}\sqrt{\frac{\pi(1-\pi)}{n}}\quad\Longrightarrow\quad n=\frac{Z_{\alpha/2}^2\,\pi(1-\pi)}{E^2}\]</div>
+        <p>\(\pi\) 未知：用类似研究的 \(p\)；再不知则用 \(0.5\)（使 \(\pi(1-\pi)=0.25\) 最大，给出最保守样本量）。向上取整。</p>
+        <p class="src">PPT p.23–26</p></div></div>
+    </div>
+
+    <h3 class="sec">比例的假设检验 <small>Hypothesis Test</small></h3>
+    <div class="card"><div class="card-h"><span class="tag thm">核心</span>单个比例的 Z 检验</div><div class="card-b">
+        <p>条件：\(Y\sim\) 二项；\(n\ge30,\ n\pi_0\ge5,\ n(1-\pi_0)\ge5\)。检验统计量：</p>
+        <div class="math-block">\[Z=\frac{p-\pi_0}{\sqrt{\pi_0(1-\pi_0)/n}}\]</div>
+        <p class="src">PPT p.27–33</p></div></div>
+
+    <div class="gal-box"><button class="load-btn" data-ch="7" data-kind="ppt"></button><div class="gallery" id="g-7-ppt"></div></div>
+  </section>
+
+  <!-- ==================== TOPIC 8 ==================== -->
+  <section class="chapter" id="t8" data-ch="8">
+    <div class="ch-head"><div class="ch-num">8</div><h2>Simple Linear Regression 简单线性回归</h2><span class="sub">原 82 页 · 本手册保留前 64 页</span></div>
+    <div class="ch-meta">源文件 <code>Topic 8 Simple Linear Regression.pptx</code></div>
+    <div class="note red"><b>范围说明</b>：按你的要求，本主题<b>只整理到「Inferences about the Slope（斜率的推断/检验）」结束（PPT 第 64 页）</b>。第 65 页起的 Excel 建模、计算器操作、Applications、Time Series / Hong Kong Population、Multiple Linear Regression、Centa-City Index <b>均未收录、不考</b>。</div>
+    <div class="toc"><span>协方差</span><span>相关系数</span><span>回归模型</span><span>最小二乘</span><span>决定系数</span><span>斜率推断</span></div>
+
+    <h3 class="sec">变量关系：协方差与相关系数 <small>Association</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>协方差 Covariance</div><div class="card-b">
+        <p>度量两个数值变量共同变化的方向与强度：</p>
+        <div class="math-block">\[\mathrm{Cov}(X,Y)=\frac{\sum_{i=1}^{n}(X_i-\bar X)(Y_i-\bar Y)}{n-1}\]</div>
+        <p>正值表示同向变动，负值表示反向变动。</p>
+        <p class="src">PPT p.9–16</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>相关系数 Correlation</div><div class="card-b">
+        <div class="math-block">\[r=\frac{\mathrm{Cov}(X,Y)}{S_XS_Y}=\frac{\sum(X_i-\bar X)(Y_i-\bar Y)}{\sqrt{\sum(X_i-\bar X)^2\sum(Y_i-\bar Y)^2}}\]</div>
+        <p>\(-1\le r\le1\)；\(|r|\) 越接近 1 线性关系越强，符号表示方向。</p>
+        <p class="src">PPT p.17–27</p></div></div>
+    </div>
+
+    <h3 class="sec">线性回归模型与最小二乘 <small>Model &amp; OLS</small></h3>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>总体回归模型</div><div class="card-b">
+        <div class="math-block">\[Y_i=\beta_0+\beta_1X_i+\varepsilon_i\]</div>
+        <p>\(\beta_1\)：\(X\) 每增加 1 单位时 \(Y\) 的期望变化；\(\varepsilon_i\)：随机误差，通常假设独立、\(E(\varepsilon_i)=0\)、\(\mathrm{Var}(\varepsilon_i)=\sigma^2\)。</p>
+        <div class="math-block">\[E(Y\mid X=x)=\beta_0+\beta_1x\]</div>
+        <p class="src">PPT p.28–33, p.58</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>最小二乘估计</div><div class="card-b">
+        <p>最小化残差平方和 \(\mathrm{SSE}=\sum(Y_i-\hat Y_i)^2\)，得：</p>
+        <div class="math-block">\[b_1=\frac{\sum(X_i-\bar X)(Y_i-\bar Y)}{\sum(X_i-\bar X)^2},\qquad b_0=\bar Y-b_1\bar X\]</div>
+        <div class="math-block">\[\hat Y=b_0+b_1X\]</div>
+        <p class="src">PPT p.34–42</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">解释</span>系数含义与预测</div><div class="card-b">
+        <p>\(b_1\)：\(X\) 每增 1 单位，\(Y\) 的<b>估计</b>平均变化量；\(b_0\)：\(X=0\) 时 \(Y\) 的估计均值（仅在有意义时解释）。</p>
+        <p>把给定 \(X\) 代入 \(\hat Y=b_0+b_1X\) 即得预测值。</p>
+        <p class="src">PPT p.43–46</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>决定系数 \(R^2\)</div><div class="card-b">
+        <div class="math-block">\[R^2=\frac{\mathrm{SSR}}{\mathrm{SST}}=1-\frac{\mathrm{SSE}}{\mathrm{SST}}\]</div>
+        <p>表示 \(Y\) 的总变异中可由 \(X\) 的线性回归解释的比例，\(0\le R^2\le1\)。简单回归中 \(R^2=r^2\)。</p>
+        <p class="src">PPT p.50–56</p></div></div>
+    </div>
+
+    <h3 class="sec">斜率的推断 <small>Inferences about the Slope ★ 重点</small></h3>
+    <div class="note blue">这是 Topic 8 的终点，也是本次复习要求的截止部分。下面按 PPT p.57–64 逐页整理：从 \(b_1\) 的抽样分布 → 置信区间 → 假设检验 → 完整例题。</div>
+    <div class="grid">
+      <div class="card"><div class="card-h"><span class="tag prop">动机</span>为什么要检验 \(\beta_1\)</div><div class="card-b">
+        <p>关注形如 \(H_0:\beta_1=0\) vs \(H_1:\beta_1\ne0\) 的检验：若 \(\beta_1=0\)，则 \(X\) 与 \(Y\) <b>无线性关系</b>，此时</p>
+        <div class="math-block">\[E(Y\mid X=x)=\beta_0+0\cdot x=\beta_0\quad(\text{对所有 }x)\]</div>
+        <p>\(X\) 的变化不引起 \(Y\) 的变化。需考察 \(\beta_1\) 的最小二乘估计 \(b_1\) 的抽样分布。</p>
+        <p class="src">PPT p.57</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">假设</span>正态误差假设</div><div class="card-b">
+        <div class="math-block">\[Y_i=\beta_0+\beta_1X_i+\varepsilon_i,\qquad \varepsilon_i\ \overset{\text{iid}}{\sim}\ N(0,\sigma^2)\]</div>
+        <p>此时 \(Y_i\) 独立正态，\(E(Y_i)=\beta_0+\beta_1X_i\)，\(\mathrm{Var}(Y_i)=\sigma^2\)，且 \(X_i\) 视为已知常数。该假设可放宽，但推断会更复杂。</p>
+        <p class="src">PPT p.58</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>\(b_1\) 的抽样分布</div><div class="card-b">
+        <p>因 \(Y_i\) 正态，\(b_1\) 也正态：</p>
+        <div class="math-block">\[E(b_1)=\beta_1\ (\text{无偏}),\qquad \sigma^2_{b_1}=\frac{\sigma^2}{\sum_{i=1}^{n}(X_i-\bar X)^2}\]</div>
+        <p class="src">PPT p.59</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>估计 \(b_1\) 的标准误</div><div class="card-b">
+        <div class="math-block">\[S^2_{b_1}=\frac{S_e^2}{\sum(X_i-\bar X)^2}=\frac{\mathrm{SSE}/(n-2)}{\sum(X_i-\bar X)^2}=\frac{\sum(Y_i-\hat Y_i)^2/(n-2)}{\sum(X_i-\bar X)^2}\]</div>
+        <p>\(S_e^2=\mathrm{MSE}\) 是误差方差的无偏估计；\(S_{b_1}\) 度量不同样本下回归斜率的变化性。</p>
+        <p class="src">PPT p.59</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>斜率的置信区间</div><div class="card-b">
+        <p>用 \(S_{b_1}\) 估计 \(\sigma_{b_1}\) 后：</p>
+        <div class="math-block">\[t=\frac{b_1-\beta_1}{S_{b_1}}\sim t(n-2)\]</div>
+        <div class="math-block">\[100(1-\alpha)\%\ \mathrm{CI}:\quad b_1\pm t_{\alpha/2,\,n-2}\,S_{b_1}\]</div>
+        <p>解读：\(X\) 每增加 1 单位，\(Y\) 的期望变化落在此区间内。</p>
+        <p class="src">PPT p.60–61</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">例题</span>95% CI 计算</div><div class="card-b">
+        <p>已知 \(n=7,\ b_1=-1.09,\ S_{b_1}=0.2842\)：</p>
+        <div class="math-block">\[\mathrm{CI}=b_1\pm t_{\alpha/2,n-2}S_{b_1}=-1.09\pm2.5706\times0.2842=[-1.821,-0.359]\]</div>
+        <p>每多一年工龄，请假天数预期减少 1.821 到 0.359 天。</p>
+        <p class="src">PPT p.62</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag thm">核心</span>斜率的假设检验</div><div class="card-b">
+        <p>对 \(H_0:\beta_1=0\) vs \(H_1:\beta_1\ne0\)，检验统计量：</p>
+        <div class="math-block">\[t=\frac{b_1}{S_{b_1}}\sim t(n-2)\]</div>
+        <ul><li><b>临界值法</b>：在 \(\alpha\) 水平下，若 \(t&lt;t_{L}\) 或 \(t&gt;t_{U}\) 则拒绝 \(H_0\)（临界值取 \(t_{n-2}\) 分布表）。</li>
+        <li><b>p 值法</b>：\(p=P(T\le-|t|)+P(T\ge|t|)\)，若 \(p&lt;\alpha\) 则拒绝 \(H_0\)。</li></ul>
+        <p>同一 \(t\) 也适用于单侧检验 \(H_0:\beta_1\le0\) vs \(H_1:\beta_1&gt;0\) 等。</p>
+        <p class="src">PPT p.63</p></div></div>
+      <div class="card"><div class="card-h"><span class="tag prop">例题</span>完整的斜率检验（p.64）</div><div class="card-b">
+        <p>问：在 5% 显著性水平下，工龄是否线性影响请假天数？</p>
+        <div class="math-block">\[H_0:\beta_1=0,\qquad H_1:\beta_1\ne0,\qquad \alpha=0.05,\ n=7,\ \mathrm{df}=5\]</div>
+        <div class="math-block">\[\text{临界值}=\pm2.5706;\quad \text{若 }t&lt;-2.5706\text{ 或 }t&gt;2.5706\text{ 则拒绝 }H_0\]</div>
+        <div class="math-block">\[t=\frac{b_1}{S_{b_1}}=\frac{-1.09}{0.2842}=-3.835\]</div>
+        <p>\(0.01&lt;p\text{-value}&lt;0.02\)，在 \(\alpha=0.05\) 下<b>拒绝 \(H_0\)</b>：有证据表明工龄与请假天数线性相关。</p>
+        <p class="src">PPT p.64</p></div></div>
+    </div>
+
+    <div class="gal-box"><button class="load-btn" data-ch="8" data-kind="ppt"></button><div class="gallery" id="g-8-ppt"></div></div>
+  </section>
+
+  <!-- ==================== FORMULA CHEAT SHEET ==================== -->
+  <section class="chapter" id="formula" data-ch="formula">
+    <div class="ch-head"><div class="ch-num">Σ</div><h2>公式速查表</h2><span class="sub">按主题汇总</span></div>
+    <div class="ch-meta">一页纵览全部核心公式。点击公式可复制 LaTeX。</div>
+    <table class="formula">
+      <tr><th>主题</th><th>名称</th><th>公式</th></tr>
+      <tr><td>T1</td><td>样本方差</td><td>\(S^2=\dfrac{\sum(X_i-\bar X)^2}{n-1}\)</td></tr>
+      <tr><td>T1</td><td>IQR 异常值栅栏</td><td>\([Q_1-1.5\text{IQR},\,Q_3+1.5\text{IQR}]\)</td></tr>
+      <tr><td>T2</td><td>加法规则</td><td>\(P(A\cup B)=P(A)+P(B)-P(A\cap B)\)</td></tr>
+      <tr><td>T2</td><td>条件概率</td><td>\(P(A\mid B)=\dfrac{P(A\cap B)}{P(B)}\)</td></tr>
+      <tr><td>T2</td><td>组合数</td><td>\({}_nC_X=\dfrac{n!}{X!(n-X)!}\)</td></tr>
+      <tr><td>T3</td><td>二项 PMF</td><td>\(P(X=x)=\binom{n}{x}\pi^x(1-\pi)^{n-x}\)</td></tr>
+      <tr><td>T3</td><td>标准化</td><td>\(Z=\dfrac{X-\mu}{\sigma}\)</td></tr>
+      <tr><td>T4</td><td>标准误</td><td>\(\sigma_{\bar X}=\dfrac{\sigma}{\sqrt n}\)</td></tr>
+      <tr><td>T4</td><td>CLT</td><td>\(\bar X\approx N(\mu,\sigma^2/n)\)</td></tr>
+      <tr><td>T5</td><td>σ 已知 CI</td><td>\(\bar X\pm Z_{\alpha/2}\dfrac{\sigma}{\sqrt n}\)</td></tr>
+      <tr><td>T5</td><td>σ 未知 CI</td><td>\(\bar X\pm t_{\alpha/2,n-1}\dfrac{S}{\sqrt n}\)</td></tr>
+      <tr><td>T5</td><td>样本量</td><td>\(n=\left(\dfrac{Z_{\alpha/2}\sigma}{E}\right)^2\)</td></tr>
+      <tr><td>T6</td><td>Z 检验统计量</td><td>\(Z=\dfrac{\bar X-\mu_0}{\sigma/\sqrt n}\)</td></tr>
+      <tr><td>T6</td><td>t 检验统计量</td><td>\(t=\dfrac{\bar X-\mu_0}{S/\sqrt n}\sim t(n-1)\)</td></tr>
+      <tr><td>T6</td><td>第一类 / 第二类错误</td><td>\(\alpha=P(\text{拒绝 }H_0\mid H_0\text{ 真}),\quad \beta=P(\text{不拒绝 }H_0\mid H_0\text{ 假})\)</td></tr>
+      <tr><td>T7</td><td>比例 CI</td><td>\(p\pm Z_{\alpha/2}\sqrt{\dfrac{p(1-p)}{n}}\)</td></tr>
+      <tr><td>T7</td><td>比例 Z 检验</td><td>\(Z=\dfrac{p-\pi_0}{\sqrt{\pi_0(1-\pi_0)/n}}\)</td></tr>
+      <tr><td>T8</td><td>最小二乘斜率</td><td>\(b_1=\dfrac{\sum(X_i-\bar X)(Y_i-\bar Y)}{\sum(X_i-\bar X)^2}\)</td></tr>
+      <tr><td>T8</td><td>决定系数</td><td>\(R^2=1-\dfrac{\mathrm{SSE}}{\mathrm{SST}}\)</td></tr>
+      <tr><td>T8</td><td>斜率检验</td><td>\(t=\dfrac{b_1}{S_{b_1}},\quad S^2_{b_1}=\dfrac{\mathrm{SSE}/(n-2)}{\sum(X_i-\bar X)^2}\)</td></tr>
+    </table>
+  </section>
+
+  <!-- ==================== INDEX ==================== -->
+  <section class="chapter" id="index" data-ch="index">
+    <div class="ch-head"><div class="ch-num">≡</div><h2>文件索引与使用说明</h2></div>
+    <table class="idx">
+      <tr><th>Topic</th><th>源文件</th><th>PPT 页数</th><th>本手册收录</th></tr>
+      <tr><td>1</td><td>Topic 1 Introduction to Statistics (1).pptx</td><td class="num">95</td><td>全部 95 页</td></tr>
+      <tr><td>2</td><td>GE_Topic 2 Basic Probability.pptx</td><td class="num">37</td><td>全部 37 页</td></tr>
+      <tr><td>3</td><td>Topic 3 Discrete &amp; Continuous Probability Distributions.pptx</td><td class="num">57</td><td>全部 57 页</td></tr>
+      <tr><td>4</td><td>GE2262_Topic 4 Sampling Distributions.pptx</td><td class="num">30</td><td>全部 30 页</td></tr>
+      <tr><td>5</td><td>Topic 5_p21_correction_Confidence Interval Estimation.pptx</td><td class="num">40</td><td>全部 40 页</td></tr>
+      <tr><td>6</td><td>Topic_6_Hypothesis_Testing__Student_.pdf.pdf</td><td class="num">48</td><td>全部 48 页</td></tr>
+      <tr><td>7</td><td>Topic 7 Inference for the Proportion_v2 (1).pptx</td><td class="num">33</td><td>全部 33 页</td></tr>
+      <tr><td>8</td><td>Topic 8 Simple Linear Regression.pptx</td><td class="num">82</td><td><b>仅前 64 页</b>（到斜率检验）<span class="badge">按要求截断</span></td></tr>
+    </table>
+    <div class="note green">
+      <b>使用说明</b>
+      <ul>
+        <li>每章的「展开原 PPT 页」按钮默认收起，点击后按需加载缩略图，点击任意缩略图可放大，用 ← → 翻页、Esc 关闭。</li>
+        <li>所有公式由本地 KaTeX 渲染，<b>完全离线可用</b>；点击公式即复制其 LaTeX 源码。</li>
+        <li>顶部搜索框可跨全部主题检索卡片内容（含公式里的关键词）。</li>
+        <li>页码按 PPT 印刷页码标注，与原文件一致。</li>
+      </ul>
+    </div>
+    <div class="note green"><b>主题覆盖</b>：Topic 1–8 已全部整理完成，其中 Topic 6 的源文件是 PDF（假设检验），其余为 PPT。Topic 8 按考试范围截取到 p.64。</div>
+    <footer>GE2262 商业统计复习手册 · 由 7 份 PPT + 1 份 PDF 整理 · 404 张原页图 + LaTeX 公式 · 本地离线可用</footer>
+  </section>
+
+  <div id="lb">
+    <button class="close" aria-label="关闭">×</button>
+    <button class="nav prev" aria-label="上一页">‹</button>
+    <img id="lbimg" src="" alt="">
+    <button class="nav next" aria-label="下一页">›</button>
+    <div class="cap" id="lbcap"></div>
+  </div>
+  <button class="btn" id="toTop" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  var D = window.GE_DATA || {pages:{}};
+  var TNAME = {'1':'Topic 1 · 统计导论','2':'Topic 2 · 基础概率','3':'Topic 3 · 概率分布',
+    '4':'Topic 4 · 抽样分布','5':'Topic 5 · 置信区间','6':'Topic 6 · 假设检验','7':'Topic 7 · 比例推断','8':'Topic 8 · 线性回归'};
+  window.addEventListener('DOMContentLoaded', function(){
+    if (window.renderMathInElement) {
+      renderMathInElement(document.body, {delimiters:[
+        {left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}
+      ], throwOnError:false});
+      document.body.classList.add('math-ready');
+      document.querySelectorAll('.katex').forEach(function(k){
+        k.style.cursor='pointer'; k.title='点击复制 LaTeX';
+        k.addEventListener('click', function(){
+          var a=k.querySelector('annotation[encoding="application/x-tex"]');
+          if(!a) return;
+          var t=a.textContent;
+          if(navigator.clipboard) navigator.clipboard.writeText(t).then(function(){ toast('已复制 LaTeX：'+t.slice(0,40)+'…'); });
+        });
+      });
+    } else { document.body.classList.add('no-math'); }
+    initNav(); initGalleries(); initSearch(); initTheme();
+  });
+  function toast(msg){
+    var d=document.createElement('div'); d.textContent=msg;
+    d.style.cssText='position:fixed;bottom:26px;left:50%;transform:translateX(-50%);background:#12695e;color:#fff;padding:9px 18px;border-radius:9px;font-size:12.5px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)';
+    document.body.appendChild(d); setTimeout(function(){d.remove();},1800);
+  }
+  function initNav(){
+    var links=[].slice.call(document.querySelectorAll('#nav a'));
+    var targets=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+    function upd(){
+      var y=window.scrollY+120, cur=0;
+      targets.forEach(function(t,i){ if(t && t.offsetTop<=y) cur=i; });
+      links.forEach(function(a,i){a.classList.toggle('active',i===cur);});
+      document.getElementById('toTop').style.display = window.scrollY>500?'block':'none';
+    }
+    window.addEventListener('scroll',upd,{passive:true}); upd();
+  }
+  var lbList=[], lbIdx=0;
+  function initGalleries(){
+    document.querySelectorAll('.load-btn').forEach(function(btn){
+      var ch=btn.dataset.ch;
+      var list=(D.pages[ch])||[];
+      btn.textContent='展开 '+(TNAME[ch]||ch)+' 原 PPT 页（'+list.length+' 张）';
+      if(!list.length){btn.disabled=true;btn.textContent='无原页';return;}
+      btn.addEventListener('click',function(){
+        var box=document.getElementById('g-'+ch+'-ppt');
+        if(box.dataset.done){ box.classList.toggle('hide'); btn.textContent=box.classList.contains('hide')?btn.dataset.closed:btn.dataset.open; return; }
+        btn.dataset.open='收起原 PPT 页'; btn.dataset.closed=btn.textContent;
+        list.forEach(function(it){
+          var b=document.createElement('button'); b.className='thumb';
+          b.innerHTML='<img loading="lazy" src="'+it.s+'" alt=""><span class="lb">PPT p.'+it.n+'</span>';
+          b.addEventListener('click',function(){ openLb(box,it); });
+          box.appendChild(b);
+        });
+        box.dataset.done='1'; btn.textContent=btn.dataset.open;
+      });
+    });
+  }
+  function openLb(box,item){
+    lbList=[].slice.call(box.querySelectorAll('.thumb'));
+    lbIdx=lbList.findIndex(function(b){return b.querySelector('img').getAttribute('src')===item.s;});
+    if(lbIdx<0) lbIdx=0; showLb();
+  }
+  function showLb(){
+    var b=lbList[lbIdx]; if(!b) return;
+    var img=b.querySelector('img'), cap=b.querySelector('.lb');
+    document.getElementById('lbimg').src=img.getAttribute('src');
+    document.getElementById('lbcap').textContent=cap.textContent+'  ('+(lbIdx+1)+' / '+lbList.length+')';
+    document.getElementById('lb').classList.add('on');
+  }
+  document.getElementById('lb').addEventListener('click',function(e){
+    if(e.target.classList.contains('close')||e.target.id==='lb'){this.classList.remove('on');return;}
+    if(e.target.classList.contains('prev')){lbIdx=(lbIdx-1+lbList.length)%lbList.length;showLb();}
+    if(e.target.classList.contains('next')){lbIdx=(lbIdx+1)%lbList.length;showLb();}
+  });
+  document.addEventListener('keydown',function(e){
+    if(!document.getElementById('lb').classList.contains('on')) return;
+    if(e.key==='Escape') document.getElementById('lb').classList.remove('on');
+    if(e.key==='ArrowLeft'){lbIdx=(lbIdx-1+lbList.length)%lbList.length;showLb();}
+    if(e.key==='ArrowRight'){lbIdx=(lbIdx+1)%lbList.length;showLb();}
+  });
+  function initSearch(){
+    var q=document.getElementById('q'), info=document.getElementById('searchinfo');
+    var items=[].slice.call(document.querySelectorAll('.card'));
+    items.forEach(function(el){ el.dataset.txt=(el.textContent||'').toLowerCase().replace(/\s+/g,' '); });
+    q.addEventListener('input',function(){
+      var s=q.value.trim().toLowerCase();
+      if(!s){ items.forEach(function(el){el.classList.remove('hide');}); info.textContent=''; return; }
+      var n=0;
+      items.forEach(function(el){
+        var hit=el.dataset.txt.indexOf(s)>=0;
+        el.classList.toggle('hide',!hit); if(hit)n++;
+      });
+      info.textContent='命中 '+n+' 条';
+    });
+  }
+  function initTheme(){
+    if(localStorage.getItem('ge-dark')==='1') document.body.classList.add('dark');
+    document.getElementById('theme').addEventListener('click',function(){
+      document.body.classList.toggle('dark');
+      localStorage.setItem('ge-dark',document.body.classList.contains('dark')?'1':'0');
+    });
+    document.getElementById('toTop').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  }
+})();
+</script>
+</div>
+</body>
+</html>

@@ -1,0 +1,4 @@
+_*.png
+_*.html
+*.pyc
+__pycache__/
